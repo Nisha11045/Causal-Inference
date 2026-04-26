@@ -1,2 +1,2 @@
 # Causal-Inference
-Assignments of Causal Inference subject.
+This subject explains how to identify and estimate causal effects not just correlations from data.
